@@ -8,6 +8,15 @@ sumAll(1, 4) // returns the sum of 1 + 2 + 3 + 4 which is 10
 
 If the function receives invalid arguments (such as negative numbers, non-integers, strings etc. - anything other than positive integers), it should return the string `'ERROR'`.
 
+
+
+
+
+
+
+
+
+
 ## Hints
 
 - How will you ensure you're summing all integers within the correct range, no matter the order of the inputs?
